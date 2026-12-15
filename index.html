@@ -4,128 +4,171 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>LNY Finance & Credit | ศูนย์รวมเปรียบเทียบบัตรเครดิต บัตรกดเงินสด และสินเชื่อ</title>
-  <meta name="description" content="เปรียบเทียบสมัครบัตรเครดิต บัตรกดเงินสด สินเชื่อส่วนบุคคล สินเชื่อทะเบียนรถยนต์ และรีไฟแนนซ์บ้าน จากธนาคารชั้นนำ พร้อมเครื่องคำนวณค่างวดฟรี" />
+  <meta name="description" content="เปรียบเทียบสมัครบัตรเครดิต บัตรกดเงินสด สินเชื่อส่วนบุคคล ทะเบียนรถยนต์ และรีไฟแนนซ์บ้าน จากธนาคารชั้นนำ พร้อมเครื่องคำนวณค่างวดฟรี" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23facc15'/><text x='50' y='67' font-size='44' font-weight='bold' text-anchor='middle' fill='%23060d1f'>LNY</text></svg>" />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <style>
-    body { font-family: 'Prompt', sans-serif; background-color: #060d1f; color: #f8fafc; }
-    .glass-card { background: rgba(15, 23, 42, 0.78); backdrop-filter: blur(12px); border: 1px solid rgba(56, 189, 248, 0.2); transition: all 0.25s ease; }
-    .glass-card:hover { border-color: rgba(250, 204, 21, 0.55); transform: translateY(-3px); }
-    .cat-btn.active { background: #facc15; color: #090d16; font-weight: 700; border-color: #facc15; }
-  </style>
 </head>
 <body class="min-h-screen flex flex-col">
 
-  <!-- แถบประกาศเกณฑ์ ธปท. ด้านบนสุด -->
-  <div class="bg-amber-500/15 border-b border-amber-400/30 text-amber-200 text-center text-[11px] sm:text-xs py-2 px-4">
-    ⚠️ <strong>คำแนะนำตามเกณฑ์ ธปท.:</strong> ใช้เท่าที่จำเป็นและชำระคืนได้เต็มจำนวนตามกำหนด จะได้ไม่เสียดอกเบี้ย 16% ต่อปี | กู้เท่าที่จำเป็นและชำระคืนไหว เงื่อนไขตามที่ธนาคารกำหนด
+  <!-- แถบเกณฑ์ ธปท. -->
+  <div class="bg-amber-500/15 border-b border-amber-400/30 text-amber-200 text-center text-[10px] sm:text-xs py-1.5 px-3 leading-snug">
+    ⚠️ <strong>เกณฑ์ ธปท.:</strong> บัตรเครดิตใช้เท่าที่จำเป็นและชำระคืนเต็มจำนวนตามกำหนด จะได้ไม่เสียดอกเบี้ย 16%/ปี | สินเชื่อกู้เท่าที่จำเป็นและชำระคืนไหว
   </div>
 
-  <!-- Navbar -->
-  <header class="sticky top-0 z-40 bg-[#060d1f]/90 backdrop-blur-md border-b border-slate-800">
-    <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
-      <div class="flex items-center gap-3">
-        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-400 to-yellow-600 flex items-center justify-center font-bold text-slate-950 text-lg shadow-lg">
+  <!-- Header กะทัดรัด -->
+  <header class="sticky top-0 z-40 bg-[#060d1f]/95 backdrop-blur-md border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-3 sm:px-5 py-2.5 flex items-center justify-between gap-2.5">
+      <a href="index.html" class="flex items-center gap-2.5 shrink-0">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-amber-400 to-yellow-600 flex items-center justify-center font-bold text-slate-950 text-base shadow">
           LNY
         </div>
         <div>
-          <p class="text-[10px] uppercase tracking-wider text-amber-400 font-semibold">LNY DIGITAL PLATFORM | การเงิน & สินเชื่อ</p>
-          <h1 class="text-base sm:text-lg font-bold text-white leading-tight">LNY FINANCE & CREDIT</h1>
+          <p class="text-[9px] uppercase tracking-wider text-amber-400 font-semibold leading-none">LNY DIGITAL PLATFORM</p>
+          <h1 class="text-sm sm:text-base font-bold text-white leading-tight">LNY FINANCE & CREDIT</h1>
         </div>
-      </div>
+      </a>
 
-      <div class="flex-1 max-w-md w-full">
-        <input id="searchInput" type="text" placeholder="🔍 ค้นหาบัตรเครดิต, กดเงินสด, KTC, ttb, กรุงศรี, สินเชื่อรถ..."
-          class="w-full px-4 py-2 rounded-xl bg-slate-900/90 border border-slate-700 text-xs sm:text-sm text-white placeholder-slate-400 focus:outline-none focus:border-amber-400" />
+      <div class="flex-1 max-w-md">
+        <input id="searchInput" type="text" placeholder="🔍 ค้นหาบัตรเครดิต, กดเงินสด, KTC, ttb, กรุงศรี..."
+          class="w-full px-3.5 py-1.5 sm:py-2 rounded-xl bg-slate-900 border border-slate-700 text-xs text-white placeholder-slate-400 focus:outline-none focus:border-amber-400" />
       </div>
     </div>
   </header>
 
-  <main class="flex-1 max-w-7xl w-full mx-auto px-4 py-6 space-y-6">
+  <main class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-5 py-4 sm:py-6 space-y-5">
 
-    <!-- Hero Banner + เครื่องคำนวณค่างวด -->
-    <section class="grid grid-cols-1 lg:grid-cols-12 gap-5">
-      <div class="lg:col-span-7 glass-card rounded-2xl p-6 sm:p-8 flex flex-col justify-between bg-gradient-to-br from-slate-900 via-[#0b1938] to-slate-900">
-        <div class="space-y-3">
-          <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-amber-400/15 text-amber-300 border border-amber-400/30">
-            ศูนย์รวมผลิตภัณฑ์การเงินออนไลน์ครบวงจร
-          </span>
-          <h2 class="text-2xl sm:text-3xl font-bold text-white leading-snug">
-            เปรียบเทียบบัตรเครดิต บัตรกดเงินสด <br class="hidden sm:inline" />
-            <span class="text-amber-400">และสินเชื่ออนุมัติไวจากสถาบันการเงินชั้นนำ</span>
+    <!-- Hero + เครื่องคำนวณค่างวด (จัดให้กระชับบนมือถือ ไม่กินพื้นที่ยาว) -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-3.5 sm:gap-5">
+      <div class="lg:col-span-7 glass-card rounded-2xl p-4 sm:p-6 flex flex-col justify-between bg-gradient-to-br from-slate-900 via-[#0c1d42] to-slate-900">
+        <div class="space-y-2">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-2.5 py-0.5 rounded-full text-[10px] sm:text-xs font-semibold bg-amber-400/15 text-amber-300 border border-amber-400/30">
+              เปรียบเทียบผลิตภัณฑ์การเงิน 24 รายการ
+            </span>
+            <span class="text-[10px] sm:text-xs text-cyan-400">ส่งตรงจากธนาคาร & สถาบันการเงิน</span>
+          </div>
+          <h2 class="text-lg sm:text-2xl font-bold text-white leading-snug">
+            ศูนย์รวมบัตรเครดิต บัตรกดเงินสด <span class="text-amber-400">และสินเชื่ออนุมัติไว</span>
           </h2>
-          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-            คัดสรรผลิตภัณฑ์การเงินตรงจากธนาคารและผู้ให้บริการที่ได้รับอนุญาตอย่างถูกต้อง ทั้งบัตรเครดิตคืนเงิน บัตรกดเงินสด สินเชื่อรวมหนี้ สินเชื่อทะเบียนรถ และรีไฟแนนซ์บ้าน
+          <p class="hidden sm:block text-xs text-slate-300 leading-relaxed">
+            คัดสรรโปรโมชันตรงจากสถาบันการเงินชั้นนำ เลือกกรองตามประเภทสินเชื่อหรือธนาคารที่ต้องการ พร้อมเครื่องคำนวณค่างวดวางแผนก่อนสมัคร
           </p>
         </div>
-        <div class="pt-5 flex flex-wrap gap-2">
-          <a href="#dealsGrid" class="px-5 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-xs sm:text-sm transition">
-            ดูผลิตภัณฑ์ทั้งหมด (24 รายการ) ↓
+
+        <!-- แถบโลโก้ธนาคารด่วน -->
+        <div class="pt-3 mt-3 border-t border-slate-800/80 flex items-center justify-between gap-2">
+          <div class="flex flex-wrap gap-1.5 text-[10px] text-slate-300">
+            <span class="px-2 py-0.5 rounded bg-slate-800">UOB</span>
+            <span class="px-2 py-0.5 rounded bg-slate-800">KTC</span>
+            <span class="px-2 py-0.5 rounded bg-slate-800">ttb</span>
+            <span class="px-2 py-0.5 rounded bg-slate-800">Krungsri</span>
+            <span class="px-2 py-0.5 rounded bg-slate-800">LH Bank</span>
+            <span class="px-2 py-0.5 rounded bg-slate-800">กสิกรไทย</span>
+          </div>
+          <a href="#catalogSection" class="shrink-0 px-3 py-1.5 rounded-lg bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-[11px] transition">
+            เลือกดูรายการ ↓
           </a>
         </div>
       </div>
 
-      <!-- เครื่องคำนวณค่างวดสินเชื่อเบื้องต้น -->
-      <div class="lg:col-span-5 glass-card rounded-2xl p-6 space-y-4">
+      <!-- เครื่องคำนวณค่างวด -->
+      <div class="lg:col-span-5 glass-card rounded-2xl p-4 sm:p-5 space-y-2.5">
         <div class="flex items-center justify-between">
-          <h3 class="text-sm sm:text-base font-bold text-amber-400">🧮 เครื่องคำนวณค่างวดผ่อนชำระเบื้องต้น</h3>
-          <span class="text-[11px] text-slate-400">วางแผนก่อนกู้</span>
+          <h3 class="text-xs sm:text-sm font-bold text-amber-400">🧮 คำนวณค่างวดผ่อนชำระเบื้องต้น</h3>
+          <button id="toggleCalcBtn" class="sm:hidden text-[11px] text-cyan-400 underline">ย่อ/ขยาย</button>
         </div>
-        <div class="grid grid-cols-3 gap-2.5">
-          <div>
-            <label class="block text-[11px] text-slate-400 mb-1">วงเงินกู้ (บาท)</label>
-            <input id="loanAmount" type="number" value="50000" class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 text-xs text-white" />
+        <div id="calcBody" class="space-y-2.5">
+          <div class="grid grid-cols-3 gap-2">
+            <div>
+              <label class="block text-[10px] text-slate-400 mb-0.5">วงเงิน (บาท)</label>
+              <input id="loanAmount" type="number" value="50000" class="w-full px-2.5 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs text-white" />
+            </div>
+            <div>
+              <label class="block text-[10px] text-slate-400 mb-0.5">ดอกเบี้ย (%/ปี)</label>
+              <input id="interestRate" type="number" step="0.5" value="16" class="w-full px-2.5 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs text-white" />
+            </div>
+            <div>
+              <label class="block text-[10px] text-slate-400 mb-0.5">ระยะผ่อน (ด.)</label>
+              <input id="loanMonths" type="number" value="24" class="w-full px-2.5 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs text-white" />
+            </div>
           </div>
-          <div>
-            <label class="block text-[11px] text-slate-400 mb-1">ดอกเบี้ย (%/ปี)</label>
-            <input id="interestRate" type="number" step="0.5" value="16" class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 text-xs text-white" />
+          <div class="flex items-center gap-2">
+            <button id="calcLoanBtn" class="px-3.5 py-1.5 rounded-lg bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold text-xs shrink-0 transition">
+              คำนวณ
+            </button>
+            <div id="loanResult" class="flex-1 px-2.5 py-1.5 rounded-lg bg-slate-950/90 border border-slate-800 text-[11px] text-slate-300 truncate">
+              ผ่อน <strong class="text-amber-400">~2,448 บ./เดือน</strong> (รวม 58,756 บ.)
+            </div>
           </div>
-          <div>
-            <label class="block text-[11px] text-slate-400 mb-1">ระยะผ่อน (เดือน)</label>
-            <input id="loanMonths" type="number" value="24" class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 text-xs text-white" />
-          </div>
-        </div>
-        <button id="calcLoanBtn" class="w-full py-2.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold text-xs transition">
-          คำนวณค่างวดต่อเดือน
-        </button>
-        <div id="loanResult" class="p-3 rounded-xl bg-slate-950/90 border border-slate-800 text-xs text-slate-300 leading-relaxed">
-          ผ่อนชำระประมาณ <strong class="text-amber-400">~2,448 บาท/เดือน</strong> (ยอดชำระรวมโดยประมาณ 58,756 บาท)
         </div>
       </div>
     </section>
 
-    <!-- ตัวกรองหมวดหมู่ -->
-    <section class="glass-card rounded-2xl p-4 sm:p-5 space-y-3">
-      <div class="flex items-center justify-between">
-        <h3 class="text-sm font-bold text-white">เลือกหมวดหมู่ผลิตภัณฑ์การเงิน</h3>
-        <span id="resultCount" class="text-xs text-amber-400 font-medium">แสดง 24 รายการ</span>
-      </div>
-      <div class="flex flex-wrap gap-2">
-        <button class="cat-btn active px-3.5 py-2 rounded-xl border border-slate-700 text-xs transition" data-cat="all">✨ ทั้งหมด</button>
-        <button class="cat-btn px-3.5 py-2 rounded-xl border border-slate-700 text-xs transition" data-cat="credit_card">💳 บัตรเครดิต</button>
-        <button class="cat-btn px-3.5 py-2 rounded-xl border border-slate-700 text-xs transition" data-cat="personal_loan">💵 บัตรกดเงินสด & สินเชื่อบุคคล</button>
-        <button class="cat-btn px-3.5 py-2 rounded-xl border border-slate-700 text-xs transition" data-cat="car_loan">🚗 สินเชื่อทะเบียนรถยนต์</button>
-        <button class="cat-btn px-3.5 py-2 rounded-xl border border-slate-700 text-xs transition" data-cat="home_loan">🏠 สินเชื่อบ้าน & รีไฟแนนซ์</button>
-      </div>
-    </section>
+    <!-- พื้นที่หลัก: เมนูฝั่งซ้าย (Desktop Sidebar) + พื้นที่แสดงการ์ดฝั่งขวา -->
+    <section id="catalogSection" class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
 
-    <!-- ตารางการ์ดผลิตภัณฑ์การเงิน -->
-    <section id="dealsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4"></section>
+      <!-- เมนูฝั่งซ้าย (Sidebar บน Desktop / แถบตัวกรองบนมือถือ) -->
+      <aside class="lg:col-span-3 glass-card rounded-2xl p-4 space-y-4 lg:sticky lg:top-16">
+        <!-- หมวดหมู่ผลิตภัณฑ์ -->
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-amber-400 mb-2">📂 ประเภทผลิตภัณฑ์</h3>
+          <div id="categoryMenu" class="flex lg:flex-col gap-1.5 overflow-x-auto pb-1 lg:pb-0">
+            <button class="filter-btn active text-left px-3 py-2 rounded-xl text-xs whitespace-nowrap" data-cat="all">✨ ทั้งหมด (24)</button>
+            <button class="filter-btn text-left px-3 py-2 rounded-xl text-xs whitespace-nowrap" data-cat="credit_card">💳 บัตรเครดิต</button>
+            <button class="filter-btn text-left px-3 py-2 rounded-xl text-xs whitespace-nowrap" data-cat="personal_loan">💵 บัตรกดเงินสด & สินเชื่อบุคคล</button>
+            <button class="filter-btn text-left px-3 py-2 rounded-xl text-xs whitespace-nowrap" data-cat="car_loan">🚗 สินเชื่อทะเบียนรถยนต์</button>
+            <button class="filter-btn text-left px-3 py-2 rounded-xl text-xs whitespace-nowrap" data-cat="home_loan">🏠 สินเชื่อบ้าน & รีไฟแนนซ์</button>
+          </div>
+        </div>
+
+        <!-- เลือกตามธนาคาร / สถาบันการเงิน -->
+        <div class="pt-3 border-t border-slate-800">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-cyan-400 mb-2">🏦 เลือกธนาคาร / ผู้ให้บริการ</h3>
+          <div id="bankMenu" class="flex lg:flex-col gap-1.5 overflow-x-auto pb-1 lg:pb-0">
+            <button class="filter-btn active text-left px-3 py-1.5 rounded-xl text-xs whitespace-nowrap" data-bank="all">ทุกธนาคาร / ทุกค่าย</button>
+            <button class="filter-btn text-left px-3 py-1.5 rounded-xl text-xs whitespace-nowrap" data-bank="ttb">🔵 ธนาคารทีทีบี (ttb)</button>
+            <button class="filter-btn text-left px-3 py-1.5 rounded-xl text-xs whitespace-nowrap" data-bank="krungsri">🟡 เครือกรุงศรี (Krungsri / Car4Cash)</button>
+            <button class="filter-btn text-left px-3 py-1.5 rounded-xl text-xs whitespace-nowrap" data-bank="lh">🟢 ธนาคารแลนด์ แอนด์ เฮ้าส์ (LH Bank)</button>
+            <button class="filter-btn text-left px-3 py-1.5 rounded-xl text-xs whitespace-nowrap" data-bank="ktc">🔴 บัตรกรุงไทย (KTC)</button>
+            <button class="filter-btn text-left px-3 py-1.5 rounded-xl text-xs whitespace-nowrap" data-bank="uob">🔷 ธนาคารยูโอบี (UOB)</button>
+            <button class="filter-btn text-left px-3 py-1.5 rounded-xl text-xs whitespace-nowrap" data-bank="nonbank">🟠 ศรีสวัสดิ์ / กสิกรลีสซิ่ง / โลตัส / อื่นๆ</button>
+          </div>
+        </div>
+      </aside>
+
+      <!-- ฝั่งขวา: หัวข้อสถานะ + ตารางการ์ด + ปุ่มเปลี่ยนหน้า (Pagination) -->
+      <div class="lg:col-span-9 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 bg-slate-900/70 border border-slate-800 rounded-xl px-3.5 py-2.5">
+          <div class="flex items-center gap-2">
+            <span id="activeFilterTitle" class="text-xs sm:text-sm font-bold text-white">แสดงผลิตภัณฑ์ทั้งหมด</span>
+            <span id="resultCount" class="px-2 py-0.5 rounded-md bg-amber-400/15 text-amber-300 text-[11px] font-semibold">24 รายการ</span>
+          </div>
+          <span id="pageIndicator" class="text-[11px] text-slate-400">หน้า 1 / 1</span>
+        </div>
+
+        <!-- กริดการ์ด (2x2 บนมือถือแนวตั้ง / 3 คอลัมน์บนแนวนอนและ Desktop) -->
+        <div id="dealsGrid" class="cards-grid"></div>
+
+        <!-- แถบเปลี่ยนหน้าทีละชุด (Pagination) -->
+        <div id="paginationBar" class="flex items-center justify-center gap-2 pt-2"></div>
+      </div>
+
+    </section>
 
   </main>
 
-  <footer class="border-t border-slate-800 bg-slate-950/90 py-6 px-4 text-center text-xs text-slate-400 space-y-2 mt-10">
-    <p class="text-amber-300 font-medium">
-      คำเตือนตามหลักเกณฑ์ธนาคารแห่งประเทศไทย: บัตรเครดิตใช้เท่าที่จำเป็นและชำระคืนได้เต็มจำนวนตามกำหนด จะได้ไม่เสียดอกเบี้ย 16% ต่อปี | สินเชื่อกู้เท่าที่จำเป็นและชำระคืนไหว
+  <footer class="border-t border-slate-800 bg-slate-950/90 py-5 px-4 text-center text-xs text-slate-400 space-y-2 mt-8">
+    <p class="text-amber-300 font-medium text-[11px] sm:text-xs">
+      คำเตือนตามหลักเกณฑ์ ธปท.: บัตรเครดิตใช้เท่าที่จำเป็นและชำระคืนได้เต็มจำนวนตามกำหนด จะได้ไม่เสียดอกเบี้ย 16% ต่อปี | สินเชื่อกู้เท่าที่จำเป็นและชำระคืนไหว
     </p>
     <div class="flex justify-center gap-4 text-slate-300 pt-1">
-  <a href="index.html" class="text-amber-400">หน้าหลัก</a>
-  <a href="about.html" class="hover:text-amber-400">เกี่ยวกับเรา</a>
-  <a href="privacy.html" class="hover:text-amber-400">นโยบายความเป็นส่วนตัว</a>
-  <a href="terms.html" class="hover:text-amber-400">ข้อกำหนดการใช้งาน</a>
-</div>
-    <p>© 2026 LNY Finance & Credit — พัฒนาและดูแลระบบอัตโนมัติโดย LNY Digital Solution</p>
+      <a href="index.html" class="text-amber-400">หน้าหลัก</a>
+      <a href="about.html" class="hover:text-amber-400">เกี่ยวกับเรา</a>
+      <a href="privacy.html" class="hover:text-amber-400">นโยบายความเป็นส่วนตัว</a>
+      <a href="terms.html" class="hover:text-amber-400">ข้อกำหนดการใช้งาน</a>
+    </div>
+    <p class="text-[11px]">© 2026 LNY Finance & Credit — พัฒนาและดูแลระบบอัตโนมัติโดย LNY Digital Solution</p>
   </footer>
 
   <script src="database/affiliates.js"></script>
