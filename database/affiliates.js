@@ -1,4 +1,4 @@
-// Auto-checked by LNY Finance Sentinel Bot (15/12/2569 16:11:36)
+// Auto-updated by LNY Finance Sentinel Bot (15/12/2569 16:46:40)
 window.LNY_AFFILIATES = [
   {
     "id": "uob-tmrw",
@@ -9,8 +9,9 @@ window.LNY_AFFILIATES = [
     "desc": "บัตรเครดิตดิจิทัล UOB TMRW รับเครดิตเงินคืนสูงสุดในหมวดที่เลือก ใช้จ่ายออนไลน์และร้านค้าชั้นนำ",
     "botWarning": "ใช้เท่าที่จำเป็นและชำระคืนได้เต็มจำนวนตามกำหนด จะได้ไม่เสียดอกเบี้ย 16% ต่อปี เงื่อนไขตามที่ธนาคารกำหนด",
     "url": "https://atth.me/00btzo002anw",
-    "lastChecked": "15/12/2569 16:11:36",
-    "linkActive": true
+    "lastChecked": "15/12/2569 16:46:40",
+    "linkActive": true,
+    "bannerUrl": "https://images.accesstrade.in.th/b6a1085a27ab7bff7550f8a3bd017df8/ogImage_20260128071727.png"
   },
   {
     "id": "ktc-credit",
@@ -21,8 +22,9 @@ window.LNY_AFFILIATES = [
     "desc": "บัตรเครดิต KTC หลากหลายไลฟ์สไตล์ ผ่อนชำระ 0% นานสูงสุด 10 เดือน ณ ร้านค้าที่ร่วมรายการ",
     "botWarning": "ใช้เท่าที่จำเป็นและชำระคืนได้เต็มจำนวนตามกำหนด จะได้ไม่เสียดอกเบี้ย 16% ต่อปี เงื่อนไขตามที่ธนาคารกำหนด",
     "url": "https://atth.me/000bjw002anw",
-    "lastChecked": "15/12/2569 16:11:36",
-    "linkActive": true
+    "lastChecked": "15/12/2569 16:46:40",
+    "linkActive": true,
+    "bannerUrl": "https://images.accesstrade.in.th/f899139df5e1059396431415e770c6dd/ogImage_20260128072028.jpeg"
   },
   {
     "id": "ttb-disney",
@@ -33,8 +35,9 @@ window.LNY_AFFILIATES = [
     "desc": "บัตรเครดิตลายลิขสิทธิ์ Disney จากทีทีบี สะสมคะแนนเร็ว พร้อมสิทธิพิเศษช้อปปิ้งออนไลน์",
     "botWarning": "ใช้เท่าที่จำเป็นและชำระคืนได้เต็มจำนวนตามกำหนด จะได้ไม่เสียดอกเบี้ย 16% ต่อปี เงื่อนไขตามที่ธนาคารกำหนด",
     "url": "https://atth.me/00e6fq002anw",
-    "lastChecked": "15/12/2569 16:11:36",
-    "linkActive": true
+    "lastChecked": "15/12/2569 16:46:40",
+    "linkActive": true,
+    "bannerUrl": "https://images.accesstrade.in.th/58c54802a9fb9526cd0923353a34a7ae/ogImage_20250818091322.png"
   },
   {
     "id": "ttb-absolute",
@@ -45,8 +48,9 @@ window.LNY_AFFILIATES = [
     "desc": "เอกสิทธิ์เหนือระดับสำหรับนักเดินทางและสายช้อปออนไลน์ รับคะแนนสะสมรวดเร็ว",
     "botWarning": "ใช้เท่าที่จำเป็นและชำระคืนได้เต็มจำนวนตามกำหนด จะได้ไม่เสียดอกเบี้ย 16% ต่อปี เงื่อนไขตามที่ธนาคารกำหนด",
     "url": "https://atth.me/007bpb002anw",
-    "lastChecked": "15/12/2569 16:11:36",
-    "linkActive": true
+    "lastChecked": "15/12/2569 16:46:40",
+    "linkActive": true,
+    "bannerUrl": "https://images.accesstrade.in.th/288cc0ff022877bd3df94bc9360b9c5d/ogImage_20250818090908.png"
   },
   {
     "id": "ttb-so-chill",
@@ -57,8 +61,9 @@ window.LNY_AFFILIATES = [
     "desc": "บัตรเครดิตที่ตอบโจทย์คนต้องการความยืดหยุ่นทางการเงิน ผ่อน 0% นาน 3 เดือนทุกรายการ",
     "botWarning": "ใช้เท่าที่จำเป็นและชำระคืนได้เต็มจำนวนตามกำหนด จะได้ไม่เสียดอกเบี้ย 16% ต่อปี เงื่อนไขตามที่ธนาคารกำหนด",
     "url": "https://atth.me/007bpm002anw",
-    "lastChecked": "15/12/2569 16:11:36",
-    "linkActive": true
+    "lastChecked": "15/12/2569 16:46:40",
+    "linkActive": true,
+    "bannerUrl": "https://images.accesstrade.in.th/e57c6b956a6521b28495f2886ca0977a/ogImage_20250818091140.png"
   },
   {
     "id": "ttb-so-fast",
@@ -69,8 +74,9 @@ window.LNY_AFFILIATES = [
     "desc": "บัตรเครดิตสำหรับคนชอบสะสมแต้ม ฟรีค่าธรรมเนียมแรกเข้าและรายปีตลอดชีพ",
     "botWarning": "ใช้เท่าที่จำเป็นและชำระคืนได้เต็มจำนวนตามกำหนด จะได้ไม่เสียดอกเบี้ย 16% ต่อปี เงื่อนไขตามที่ธนาคารกำหนด",
     "url": "https://atth.me/007bpd002anw",
-    "lastChecked": "15/12/2569 16:11:36",
-    "linkActive": true
+    "lastChecked": "15/12/2569 16:46:40",
+    "linkActive": true,
+    "bannerUrl": "https://apply.ttbbank.com/form/assets/images/logo/lgs-og.png"
   },
   {
     "id": "ttb-so-smart",
@@ -81,8 +87,9 @@ window.LNY_AFFILIATES = [
     "desc": "รับเงินคืนเข้าบัญชีเงินฝากทันทีทุกยอดใช้จ่าย พร้อมบริการแบ่งจ่าย 0% 3 เดือน",
     "botWarning": "ใช้เท่าที่จำเป็นและชำระคืนได้เต็มจำนวนตามกำหนด จะได้ไม่เสียดอกเบี้ย 16% ต่อปี เงื่อนไขตามที่ธนาคารกำหนด",
     "url": "https://atth.me/007bph002anw",
-    "lastChecked": "15/12/2569 16:11:36",
-    "linkActive": true
+    "lastChecked": "15/12/2569 16:46:40",
+    "linkActive": true,
+    "bannerUrl": "https://images.accesstrade.in.th/b7ee6f5f9aa5cd17ca1aea43ce848496/ogImage_20250818091109.png"
   },
   {
     "id": "lotus-money-plus",
@@ -93,8 +100,9 @@ window.LNY_AFFILIATES = [
     "desc": "บัตรเครดิตโลตัส มันนี่ พลัส คุ้มค่าทุกการใช้จ่ายในชีวิตประจำวันและผ่อนสินค้า 0%",
     "botWarning": "ใช้เท่าที่จำเป็นและชำระคืนได้เต็มจำนวนตามกำหนด จะได้ไม่เสียดอกเบี้ย 16% ต่อปี เงื่อนไขตามที่ธนาคารกำหนด",
     "url": "https://atth.me/go/m884WvPt",
-    "lastChecked": "15/12/2569 16:11:36",
-    "linkActive": true
+    "lastChecked": "15/12/2569 16:46:40",
+    "linkActive": true,
+    "bannerUrl": "https://images.accesstrade.in.th/cfcd208495d565ef66e7dff9f98764da/ogImage_20260605095039.jpeg"
   },
   {
     "id": "krungsri-now",
@@ -105,8 +113,9 @@ window.LNY_AFFILIATES = [
     "desc": "บัตรเครดิตกรุงศรี นาว สำหรับสายช้อปออนไลน์ สตรีมมิ่ง และสั่งอาหารผ่านแอป",
     "botWarning": "ใช้เท่าที่จำเป็นและชำระคืนได้เต็มจำนวนตามกำหนด จะได้ไม่เสียดอกเบี้ย 16% ต่อปี เงื่อนไขตามที่ธนาคารกำหนด",
     "url": "https://atth.me/009d2x002anw",
-    "lastChecked": "15/12/2569 16:11:36",
-    "linkActive": true
+    "lastChecked": "15/12/2569 16:46:40",
+    "linkActive": true,
+    "bannerUrl": "https://images.accesstrade.in.th/ab88b15733f543179858600245108dd8/ogImage_20250828074917.jpeg"
   },
   {
     "id": "krungsri-jcb",
@@ -117,8 +126,9 @@ window.LNY_AFFILIATES = [
     "desc": "บัตรเครดิตกรุงศรี เจซีบี แพลทินัม เอกสิทธิ์พิเศษสำหรับคนรักอาหารญี่ปุ่นและการเดินทาง",
     "botWarning": "ใช้เท่าที่จำเป็นและชำระคืนได้เต็มจำนวนตามกำหนด จะได้ไม่เสียดอกเบี้ย 16% ต่อปี เงื่อนไขตามที่ธนาคารกำหนด",
     "url": "https://atth.me/00by89002anw",
-    "lastChecked": "15/12/2569 16:11:36",
-    "linkActive": true
+    "lastChecked": "15/12/2569 16:46:40",
+    "linkActive": true,
+    "bannerUrl": "https://images.accesstrade.in.th/b56a18e0eacdf51aa2a5306b0f533204/ogImage_20250828074949.jpeg"
   },
   {
     "id": "krungsri-lady",
@@ -129,8 +139,9 @@ window.LNY_AFFILIATES = [
     "desc": "บัตรเครดิตกรุงศรี เลดี้ ไทเทเนี่ยม ออกแบบเพื่อไลฟ์สไตล์ผู้หญิงยุคใหม่โดยเฉพาะ",
     "botWarning": "ใช้เท่าที่จำเป็นและชำระคืนได้เต็มจำนวนตามกำหนด จะได้ไม่เสียดอกเบี้ย 16% ต่อปี เงื่อนไขตามที่ธนาคารกำหนด",
     "url": "https://atth.me/00dayn002anw",
-    "lastChecked": "15/12/2569 16:11:36",
-    "linkActive": true
+    "lastChecked": "15/12/2569 16:46:40",
+    "linkActive": true,
+    "bannerUrl": "https://images.accesstrade.in.th/d240e3d38a8882ecad8633c8f9c78c9b/ogImage_20250828075011.jpeg"
   },
   {
     "id": "krungsri-signature",
@@ -141,8 +152,9 @@ window.LNY_AFFILIATES = [
     "desc": "บัตรเครดิตกรุงศรี ซิกเนเจอร์ ยกระดับการใช้จ่ายพร้อมรับเครดิตเงินคืนเติมน้ำมันและห้างดัง",
     "botWarning": "ใช้เท่าที่จำเป็นและชำระคืนได้เต็มจำนวนตามกำหนด จะได้ไม่เสียดอกเบี้ย 16% ต่อปี เงื่อนไขตามที่ธนาคารกำหนด",
     "url": "https://atth.me/00dayr002anw",
-    "lastChecked": "15/12/2569 16:11:36",
-    "linkActive": true
+    "lastChecked": "15/12/2569 16:46:40",
+    "linkActive": true,
+    "bannerUrl": "https://images.accesstrade.in.th/0f840be9b8db4d3fbd5ba2ce59211f55/ogImage_20250828075041.jpeg"
   },
   {
     "id": "ttb-flash",
@@ -153,8 +165,9 @@ window.LNY_AFFILIATES = [
     "desc": "บัตรกดเงินสด ทีทีบี แฟลช แบ่งจ่ายรายเดือนได้นานสูงสุด 60 เดือน",
     "botWarning": "กู้เท่าที่จำเป็นและชำระคืนไหว อัตราดอกเบี้ยตามที่ธนาคารกำหนด",
     "url": "https://atth.me/007bpp002anw",
-    "lastChecked": "15/12/2569 16:11:36",
-    "linkActive": true
+    "lastChecked": "15/12/2569 16:46:40",
+    "linkActive": true,
+    "bannerUrl": "https://apply.ttbbank.com/form/assets/images/logo/lgs-og.png"
   },
   {
     "id": "kashjoy",
@@ -165,8 +178,9 @@ window.LNY_AFFILIATES = [
     "desc": "สินเชื่อส่วนบุคคลและบัตรกดเงินสด แคชจอย ตอบโจทย์สภาพคล่องฉุกเฉิน",
     "botWarning": "กู้เท่าที่จำเป็นและชำระคืนไหว อัตราดอกเบี้ยตามที่บริษัทกำหนด",
     "url": "https://atth.me/008izv002anw",
-    "lastChecked": "15/12/2569 16:11:36",
-    "linkActive": true
+    "lastChecked": "15/12/2569 16:46:40",
+    "linkActive": true,
+    "bannerUrl": "https://accesstrade.global/Assets/img/AT_logo.png"
   },
   {
     "id": "ttb-cash-2-go",
@@ -177,8 +191,9 @@ window.LNY_AFFILIATES = [
     "desc": "สินเชื่อบุคคล ทีทีบี แคชทูโก ไม่ต้องใช้หลักทรัพย์หรือบุคคลค้ำประกัน",
     "botWarning": "กู้เท่าที่จำเป็นและชำระคืนไหว อัตราดอกเบี้ยตามที่ธนาคารกำหนด",
     "url": "https://atth.me/007bpn002anw",
-    "lastChecked": "15/12/2569 16:11:36",
-    "linkActive": true
+    "lastChecked": "15/12/2569 16:46:40",
+    "linkActive": true,
+    "bannerUrl": "https://images.accesstrade.in.th/86b122d4358357d834a87ce618a55de0/ogImage_20250818090807.png"
   },
   {
     "id": "lh-balance-transfer",
@@ -189,8 +204,9 @@ window.LNY_AFFILIATES = [
     "desc": "สินเชื่อส่วนบุคคลเพื่อการโอนยอดหนี้จากธนาคารแลนด์ แอนด์ เฮ้าส์ ดอกเบี้ยพิเศษ",
     "botWarning": "กู้เท่าที่จำเป็นและชำระคืนไหว อัตราดอกเบี้ยตามที่ธนาคารกำหนด",
     "url": "https://atth.me/00eeae002anw",
-    "lastChecked": "15/12/2569 16:11:36",
-    "linkActive": true
+    "lastChecked": "15/12/2569 16:46:40",
+    "linkActive": true,
+    "bannerUrl": "https://images.accesstrade.in.th/cfcd208495d565ef66e7dff9f98764da/ogImage_20250818063024.jpeg"
   },
   {
     "id": "lh-happy-cash",
@@ -201,8 +217,9 @@ window.LNY_AFFILIATES = [
     "desc": "สินเชื่อส่วนบุคคล แฮปปี้ แคช จาก LH Bank รองรับทุกเป้าหมายการใช้จ่าย",
     "botWarning": "กู้เท่าที่จำเป็นและชำระคืนไหว อัตราดอกเบี้ยตามที่ธนาคารกำหนด",
     "url": "https://atth.me/00eeah002anw",
-    "lastChecked": "15/12/2569 16:11:36",
-    "linkActive": true
+    "lastChecked": "15/12/2569 16:46:40",
+    "linkActive": true,
+    "bannerUrl": "https://images.accesstrade.in.th/cfcd208495d565ef66e7dff9f98764da/ogImage_20250818063307.jpeg"
   },
   {
     "id": "krungsri-first-choice",
@@ -213,8 +230,9 @@ window.LNY_AFFILIATES = [
     "desc": "กรุงศรีเฟิร์สช้อยส์ อนุมัติไว พร้อมโปรโมชันผ่อนมือถือและเครื่องใช้ไฟฟ้าทั่วประเทศ",
     "botWarning": "ใช้เท่าที่จำเป็นและชำระคืนได้เต็มจำนวนตามกำหนด จะได้ไม่เสียดอกเบี้ย 16% ต่อปี เงื่อนไขตามที่บริษัทกำหนด",
     "url": "https://atth.me/00e8x1002anw",
-    "lastChecked": "15/12/2569 16:11:36",
-    "linkActive": true
+    "lastChecked": "15/12/2569 16:46:40",
+    "linkActive": true,
+    "bannerUrl": "https://images.accesstrade.in.th/b4d168b48157c623fbd095b4a565b5bb/ogImage_20260203042717.png"
   },
   {
     "id": "srisawad",
@@ -225,8 +243,9 @@ window.LNY_AFFILIATES = [
     "desc": "สินเชื่อทะเบียนรถยนต์และรถจักรยานยนต์ อนุมัติไว สาขาครอบคลุมทั่วประเทศ",
     "botWarning": "กู้เท่าที่จำเป็นและชำระคืนไหว อัตราดอกเบี้ยตามที่บริษัทกำหนด",
     "url": "https://atth.me/00c27p002anw",
-    "lastChecked": "15/12/2569 16:11:36",
-    "linkActive": true
+    "lastChecked": "15/12/2569 16:46:40",
+    "linkActive": true,
+    "bannerUrl": "https://images.accesstrade.in.th/3e89ebdb49f712c7d90d1b39e348bbbf/ogImage_20260203042827.png"
   },
   {
     "id": "car4cash",
@@ -237,8 +256,9 @@ window.LNY_AFFILIATES = [
     "desc": "บริการสินเชื่อเพื่อคนมีรถจากกรุงศรี ออโต้ มีทั้งแบบโอนเล่มและไม่โอนเล่มทะเบียน",
     "botWarning": "กู้เท่าที่จำเป็นและชำระคืนไหว อัตราดอกเบี้ยตามที่ธนาคารกำหนด",
     "url": "https://atth.me/00eq00002anw",
-    "lastChecked": "15/12/2569 16:11:36",
-    "linkActive": true
+    "lastChecked": "15/12/2569 16:46:40",
+    "linkActive": true,
+    "bannerUrl": "https://images.accesstrade.in.th/c6bff625bdb0393992c9d4db0c6bbe45/ogImage_20260514045548.png"
   },
   {
     "id": "kasikorn-leasing",
@@ -249,7 +269,7 @@ window.LNY_AFFILIATES = [
     "desc": "กู้เงินด่วนคนมีรถ วงเงินสูง ดอกเบี้ยต่ำ ยังมีรถขับใช้งานได้ตามปกติ",
     "botWarning": "กู้เท่าที่จำเป็นและชำระคืนไหว อัตราดอกเบี้ยตามที่ธนาคารกำหนด",
     "url": "https://atth.me/000bmp002anw",
-    "lastChecked": "15/12/2569 16:11:36",
+    "lastChecked": "15/12/2569 16:46:40",
     "linkActive": false
   },
   {
@@ -261,8 +281,9 @@ window.LNY_AFFILIATES = [
     "desc": "บริการสินเชื่อเงินด่วนใกล้บ้าน ไม่ต้องใช้คนค้ำประกัน ไม่ต้องโอนเล่ม",
     "botWarning": "กู้เท่าที่จำเป็นและชำระคืนไหว อัตราดอกเบี้ยตามที่บริษัทกำหนด",
     "url": "https://atth.me/00eabp002anw",
-    "lastChecked": "15/12/2569 16:11:36",
-    "linkActive": true
+    "lastChecked": "15/12/2569 16:46:40",
+    "linkActive": true,
+    "bannerUrl": "https://images.accesstrade.in.th/cd89fef7ffdd490db800357f47722b20/ogImage_20250904082017.png"
   },
   {
     "id": "lh-home-for-cash",
@@ -273,8 +294,9 @@ window.LNY_AFFILIATES = [
     "desc": "สินเชื่ออเนกประสงค์ที่ใช้บ้านหรือคอนโดเป็นหลักประกัน ดอกเบี้ยต่ำกว่าสินเชื่อบุคคล",
     "botWarning": "กู้เท่าที่จำเป็นและชำระคืนไหว อัตราดอกเบี้ยตามที่ธนาคารกำหนด",
     "url": "https://atth.me/00eeaj002anw",
-    "lastChecked": "15/12/2569 16:11:36",
-    "linkActive": true
+    "lastChecked": "15/12/2569 16:46:40",
+    "linkActive": true,
+    "bannerUrl": "https://images.accesstrade.in.th/cfcd208495d565ef66e7dff9f98764da/ogImage_20250818063442.jpeg"
   },
   {
     "id": "lh-home-refinance",
@@ -285,7 +307,8 @@ window.LNY_AFFILIATES = [
     "desc": "รีไฟแนนซ์สินเชื่อที่อยู่อาศัยมาที่ LH Bank ฟรีค่าประเมินและค่าจดจำนองตามเงื่อนไข",
     "botWarning": "กู้เท่าที่จำเป็นและชำระคืนไหว อัตราดอกเบี้ยตามที่ธนาคารกำหนด",
     "url": "https://atth.me/00eeac002anw",
-    "lastChecked": "15/12/2569 16:11:36",
-    "linkActive": true
+    "lastChecked": "15/12/2569 16:46:40",
+    "linkActive": true,
+    "bannerUrl": "https://images.accesstrade.in.th/46072631582fc240dd2674a7d063b040/ogImage_20250818062716.jpeg"
   }
 ];
