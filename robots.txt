@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://banjonk.github.io/LNY-Finance-Credit/sitemap.xml
